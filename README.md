@@ -52,11 +52,6 @@ Run endpoints tests:
 python3 -m pytest tests/
 ```
 
-Run RAG verification script:
-```bash
-python3 scripts/verify_rag_case_study.py
-```
-
 ## 🐳 Docker
 Build and run the backend container:
 ```bash
